@@ -1,5 +1,5 @@
 # Welcome to Simple-Components docs.  
-### Simple-Comps is an easy, extensible library that provides a component system for Javascript.  
+### Simple-Comps is an easy, (soon to be) extensible library that provides a component system for Javascript.  
 
 ***
 
