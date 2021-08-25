@@ -1,8 +1,12 @@
 # Welcome to Simple-Components docs.  
-### Simple-Comps is an easy, extensible library that provides a component system for Javascript.
-  
-1. **See [downloading](downloading.md) for how to load Simple Comps in your project.  **
+### Simple-Comps is an easy, extensible library that provides a component system for Javascript.  
 
-2. **See [getting started](getting-started.md) to see examples and learn how to use Simple Comps. ** 
+***
+
+If you are interested in learning more about Simple-Components or want to use it follow the links below.
+  
+1. **See [downloading](downloading.md) for how to load Simple Comps in your project.**. 
+
+2. **See [getting started](getting-started.md) to see examples and learn how to use Simple Comps.**  
 
 3. **See [Simple-Comps in use](sp-in-use.md) for examples and ways Simple-Comps can be used.**
