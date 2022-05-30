@@ -1,4 +1,5 @@
 **THIS WIKI IS SOON TO BE DEPRECATED. ALL RELEVANT DOCUMENTATION EXISTS IN THE README.MD**
+**PLEASE MAKE SURE YOU ARE LOADING COMPONENTS FROM A SECURE SOURCE AS ANY SCRIPTS IN THE COMPONENT FILE WILL BE EXECUTED**
 
 # Welcome to Simple-Components docs.  
 ### Simple-Comps is an easy, (soon to be) extensible library that provides a component system for Javascript.  
